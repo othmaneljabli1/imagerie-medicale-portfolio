@@ -8,7 +8,7 @@ Projets de traitement d'images médicales et d'IA, réalisés en parallèle de m
 | 01-bases-numpy | L'image comme tableau, uint8 / int16, fenêtrage CT | ✅ |
 | 02-opencv-bases | Lecture DICOM, conversion HU, mesure en mm | ✅ |
 | 03-filtres | Débruitage, Otsu, morphologie, surface en mm² | ✅ |
-| 04-comptage-cellules | Comptage de cellules en microscopie | ⏳ |
+| 04-comptage-cellules | Otsu, composantes connexes, watershed, validation | ✅ |
 | 05-mesure-lesions | Mesure en mm à partir des métadonnées DICOM | ⏳ |
 | 06-segmentation-classique | Segmentation d'organes (poumons sur scanner) | ⏳ |
 
