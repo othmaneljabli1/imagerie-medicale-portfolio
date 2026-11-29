@@ -14,6 +14,7 @@ dependencies = [
     "opencv-python>=5.1.0.95",
     "pooch>=1.9.0",
     "pydicom>=3.0.2",
+    "pynrrd>=1.1.4",
     "scikit-image>=0.26.0",
 ]
 

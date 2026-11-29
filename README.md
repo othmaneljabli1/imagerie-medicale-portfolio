@@ -10,7 +10,7 @@ Projets de traitement d'images médicales et d'IA, réalisés en parallèle de m
 | 03-filtres | Débruitage, Otsu, morphologie, surface en mm² | ✅ |
 | 04-comptage-cellules | Otsu, composantes connexes, watershed, validation | ✅ |
 | 05-mesure-lesions | Module de mesure : diamètres, surface en mm², garde-fous | ✅ |
-| 06-segmentation-classique | Segmentation d'organes (poumons sur scanner) | ⏳ |
+| 06-segmentation-classique | Segmentation 3D des poumons, volume en litres | ✅ |
 
 ## Stack
 Python 3.12 · NumPy · OpenCV · pydicom · scikit-image · uv
