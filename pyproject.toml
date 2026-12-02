@@ -16,6 +16,8 @@ dependencies = [
     "pydicom>=3.0.2",
     "pynrrd>=1.1.4",
     "scikit-image>=0.26.0",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
 ]
 
 [project.scripts]
