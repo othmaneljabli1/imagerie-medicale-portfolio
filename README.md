@@ -11,6 +11,7 @@ Projets de traitement d'images médicales et d'IA, réalisés en parallèle de m
 | 04-comptage-cellules | Otsu, composantes connexes, watershed, validation | ✅ |
 | 05-mesure-lesions | Module de mesure : diamètres, surface en mm², garde-fous | ✅ |
 | 06-segmentation-classique | Segmentation 3D des poumons, volume en litres | ✅ |
+| 07-pytorch-bases | Tenseurs, GPU, autograd, premier modèle | ✅ |
 
 ## Stack
-Python 3.12 · NumPy · OpenCV · pydicom · scikit-image · uv
+Python 3.12 · NumPy · OpenCV · pydicom · scikit-image · PyTorch · uv
